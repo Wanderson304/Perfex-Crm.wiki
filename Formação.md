@@ -1,5 +1,6 @@
 **Formação**
 
+[Perfex CRM serve pra mim](https://www.youtube.com/playlist?list=PLJ2JWth78tx_4_sDVLH6vo7Zn6qDnajZ1)
 [Como iniciar no PERFEX CRM?](https://www.youtube.com/watch?v=L4y2QzT_OSo&t=4s) <br>
 [Perfex – Curso de Perfex CRM para Webdesigners](https://help.perfexcrm.com/quick-installation-getting-started-tutorial/) <br>
 
