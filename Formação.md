@@ -2,7 +2,7 @@
 
 []() <br>
 []() <br>
-[]() <br>
+[Perfex – Curso de Perfex CRM para Webdesigners](https://help.perfexcrm.com/quick-installation-getting-started-tutorial/) <br>
 
 **Outros**
 
