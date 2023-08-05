@@ -1,7 +1,6 @@
 **Formação**
 
-[]() <br>
-[]() <br>
+[Como iniciar no PERFEX CRM?](https://www.youtube.com/watch?v=L4y2QzT_OSo&t=4s) <br>
 [Perfex – Curso de Perfex CRM para Webdesigners](https://help.perfexcrm.com/quick-installation-getting-started-tutorial/) <br>
 
 **Outros**
